@@ -22,7 +22,19 @@ A continuación mostraremos los MockUps principales de la interface de la pagina
 
 ## Pagina en modo Móvil 
 
+> Página principal 
+
+![Página Principal ](https://github.com/Devmmanuel/JavascriptFundamentals/blob/main/Recursos/MockUps/Mobile/P%C3%A1gina%20Principal.svg)
 
 
+> Menú desplegado 
 
+![Menú desplegado](https://github.com/Devmmanuel/JavascriptFundamentals/blob/main/Recursos/MockUps/Mobile/Men%C3%BA%20desplegado.svg)
  
+> Catálogo
+
+![Catálogo](https://github.com/Devmmanuel/JavascriptFundamentals/blob/main/Recursos/MockUps/Mobile/Cat%C3%A1logo.svg)
+
+> Vista Individual 
+
+![Vista Individual ](https://github.com/Devmmanuel/JavascriptFundamentals/blob/main/Recursos/MockUps/Mobile/Vista%20individual.svg)
