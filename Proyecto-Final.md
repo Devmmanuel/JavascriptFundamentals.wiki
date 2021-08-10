@@ -4,6 +4,8 @@ Para integrar todos los conocimientos obtenidos durante el desarrollo del progra
 
 Se realizara el desarrollo de una pagina web de recetas de cocina, la misma que consumirá una [api](https://www.themealdb.com/api.php. )
 
+Puede encontrar el proyecto dentro de la carpeta llamada "Recetario" dentro de nuestro repositorio. 
+
 Las tecnologías que se utilizarán par el desarrollo del proyecto son: 
  
 - HTML
