@@ -8,6 +8,8 @@ Los integrantes del equipo #15 que conforman este trabajo son:
 - Emmanuel Lopez  
 - Javier Tapia
 
-Liga para postwork Sesion 4 
+> Selecciona cada liga para ir a la documentación correspondiente 
 
-Liga para Proyecto Final 
+[Postwork Sesión 4](https://github.com/Devmmanuel/JavascriptFundamentals/wiki/Postwork-Sesion-4)
+
+[Proyecto final "Recetario" ](https://github.com/Devmmanuel/JavascriptFundamentals/wiki/Proyecto-Final)
