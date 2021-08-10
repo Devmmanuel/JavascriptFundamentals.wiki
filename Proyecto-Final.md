@@ -19,6 +19,18 @@ A continuación mostraremos los MockUps principales de la interface de la pagina
 
 ## Pagina en modo Desktop 
 
+> Página Principal
+
+![Página Principal ](https://github.com/Devmmanuel/JavascriptFundamentals/blob/main/Recursos/MockUps/Desktop/P%C3%A1gina%20principal.svg)
+
+> Página individual ( receta o ingrediente)
+
+![Página individual ](https://github.com/Devmmanuel/JavascriptFundamentals/blob/main/Recursos/MockUps/Desktop/P%C3%A1gina%20individual%20(receta%20o%20ing).svg)
+
+> Catálogo ( receta o ingredientes) 
+
+![Catálogo ](https://github.com/Devmmanuel/JavascriptFundamentals/blob/main/Recursos/MockUps/Desktop/Cat%C3%A1logo%20(receta%20o%20ingredientes).svg)
+
 
 ## Pagina en modo Móvil 
 
